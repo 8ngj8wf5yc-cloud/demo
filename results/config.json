@@ -1,0 +1,15 @@
+{
+  "data_seeds": [
+    41,
+    42,
+    43
+  ],
+  "runs": 10,
+  "iterations": 2000,
+  "initial_temperature": 100,
+  "cooling": 0.995,
+  "turnover_min": 15,
+  "work_end_min": 480,
+  "objective": "makespan + total overtime",
+  "clinical_validation": false
+}
